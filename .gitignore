@@ -1,0 +1,12 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.vscode/
+
+# Build output
+bin/
+obj/
+
+# Config files
+appsettings.Development.json
